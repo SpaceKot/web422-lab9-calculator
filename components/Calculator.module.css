@@ -65,3 +65,12 @@
 .equals:hover {
   background: #2ecc71;
 }
+
+.wide {
+  grid-column: span 4;
+  background: #2c6fbb;
+}
+
+.wide:hover {
+  background: #3a80cc;
+}
