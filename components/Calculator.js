@@ -51,6 +51,8 @@ export default function Calculator() {
         <button id="btn-0" className={styles.button} onClick={() => press("0")}>0</button>
         <button id="btn-equals" className={`${styles.button} ${styles.equals}`} onClick={calculate}>=</button>
         <button id="btn-add" className={`${styles.button} ${styles.operator}`} onClick={() => press("+")}>+</button>
+
+        <button id="btn-e" className={`${styles.button} ${styles.wide}`} onClick={() => press("E")}>E</button>
       </div>
     </div>
   );
